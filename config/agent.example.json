@@ -1,0 +1,39 @@
+{
+  "agent": {
+    "server_url": "https://100.120.247.42:8443",
+    "report_path": "/v1/reports",
+    "device_id": "",
+    "device_token": "",
+    "comment_secrets": "Prefer agent.secrets.json or THM_DEVICE_ID / THM_DEVICE_TOKEN env. Never commit real values.",
+    "tls_ca_file": "certs/ca.pem",
+    "report_interval_seconds": 60,
+    "reconnect_backoff_seconds_min": 5,
+    "reconnect_backoff_seconds_max": 60,
+    "visible_console": true
+  },
+  "security": {
+    "require_installation_consent": true,
+    "consent_file": "data/consent.json",
+    "recheck_consent_every_report": true,
+    "revoke_stops_immediately": true,
+    "require_standard_user": true,
+    "never_disable_cert_verification": true
+  },
+  "metrics": {
+    "include": [
+      "os",
+      "hostname",
+      "uptime_seconds",
+      "cpu.percent",
+      "memory.total_bytes",
+      "memory.used_bytes",
+      "disks"
+    ],
+    "exclude": [
+      "processes",
+      "files",
+      "shell",
+      "commands"
+    ]
+  }
+}

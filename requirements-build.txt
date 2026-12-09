@@ -1,0 +1,3 @@
+# Build-only tools for packaging the Windows agent executable.
+# Not required to run the agent from source.
+pyinstaller>=6.3,<7

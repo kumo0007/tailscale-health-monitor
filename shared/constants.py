@@ -1,0 +1,32 @@
+"""Shared v1 constants for THM."""
+
+from __future__ import annotations
+
+SCHEMA_VERSION = 1
+MAX_REPORT_BYTES = 16 * 1024
+MAX_JSON_DEPTH = 3
+MAX_DISKS = 16
+MAX_HOSTNAME_LEN = 255
+MAX_OS_FIELD_LEN = 128
+MAX_MOUNT_LEN = 260
+TIMESTAMP_SKEW_SECONDS = 120
+REPLAY_RETENTION_SECONDS = 600
+REPLAY_MAX_ENTRIES = 10_000
+
+# Token shape gates (cheap checks before Argon2id).
+DEVICE_ID_HEX_LEN = 32
+DEVICE_TOKEN_MIN_LEN = 40
+DEVICE_TOKEN_MAX_LEN = 128
+
+# Argon2id defaults (production). Tests may inject a weaker hasher.
+ARGON2_TIME_COST = 3
+ARGON2_MEMORY_COST_KIB = 65536  # 64 MiB
+ARGON2_PARALLELISM = 1
+
+# Approved v1 reporting destination (agent + provisioning). Phase 3 F1 minimum pin.
+APPROVED_REPORT_HOST = "100.120.247.42"
+APPROVED_REPORT_PORT = 8443
+APPROVED_REPORT_PATH = "/v1/reports"
+APPROVED_REPORT_URL = (
+    f"https://{APPROVED_REPORT_HOST}:{APPROVED_REPORT_PORT}{APPROVED_REPORT_PATH}"
+)

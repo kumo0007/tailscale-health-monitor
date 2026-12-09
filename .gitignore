@@ -1,0 +1,41 @@
+# Secrets and local runtime (never commit)
+certs/**
+!certs/.gitkeep
+data/**
+!data/.gitkeep
+logs/**
+!logs/.gitkeep
+
+**/server.config.json
+**/agent.config.json
+**/agent.secrets.json
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+**/.env
+**/.env.*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~

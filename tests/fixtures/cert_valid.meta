@@ -1,0 +1,5 @@
+subject=CN=thm-test-valid
+not_before_utc=2024-01-01T00:00:00Z
+not_after_utc=2030-06-15T12:30:00Z
+not_after_epoch=1907757000
+thumbprint=13103617A6F1308EAB685C148E644D52D2BBECDA

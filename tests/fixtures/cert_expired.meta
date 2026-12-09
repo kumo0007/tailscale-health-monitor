@@ -1,0 +1,5 @@
+subject=CN=thm-test-expired
+not_before_utc=2020-01-01T00:00:00Z
+not_after_utc=2021-03-01T00:00:00Z
+not_after_epoch=1614556800
+thumbprint=1F4A41EAB4383F436CB7267EACB66CDD6AB5F63B

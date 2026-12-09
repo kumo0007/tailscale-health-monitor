@@ -1,0 +1,5 @@
+subject=CN=thm-test-boundary
+not_before_utc=2024-06-01T00:00:00Z
+not_after_utc=2025-01-15T18:45:30Z
+not_after_epoch=1736966730
+thumbprint=DEEDDBA1EC6E8F8C6F5D381FA7B4717FFE93CBB6

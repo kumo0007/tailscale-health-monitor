@@ -1,0 +1,36 @@
+{
+  "server": {
+    "host": "100.120.247.42",
+    "port": 8443,
+    "tls_cert": "certs/server-cert.pem",
+    "tls_key": "certs/server-key.pem",
+    "require_tailscale_bind": true,
+    "health_enabled": true,
+    "health_token": "",
+    "comment_health_token": "Set via THM_HEALTH_TOKEN env (24+ chars). Leave empty in examples only."
+  },
+  "auth": {
+    "devices_file": "data/devices.json",
+    "argon2_note": "Server stores Argon2id hashes only; never plaintext device tokens.",
+    "max_body_bytes": 16384,
+    "ip_rate_limit_per_minute": 30,
+    "auth_failures_per_ip_per_5min": 10,
+    "auth_failures_per_device_per_5min": 5,
+    "max_concurrent_argon2": 4
+  },
+  "reports": {
+    "store_dir": "data/reports",
+    "retention": "latest_per_device_only",
+    "timestamp_skew_seconds": 120,
+    "replay_file": "data/replay.jsonl",
+    "replay_retention_seconds": 600,
+    "replay_max_entries": 10000,
+    "device_report_min_interval_seconds": 30
+  },
+  "audit": {
+    "path": "logs/server-audit.jsonl",
+    "retention_days": 30,
+    "max_bytes": 104857600,
+    "min_free_disk_bytes": 104857600
+  }
+}
