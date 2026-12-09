@@ -1,6 +1,7 @@
 # Tailscale Health Monitor (THM)
 
 ## What I'm Learning
+## I'm kumo
 Consent-based, **read-only** system health reporting between two Windows PCs over **Tailscale** using **verified HTTPS**.
 
 This repository is **independent** of `Discord-RAT-Tool`. Do not copy runtime code, configs, secrets, or ports from that project.
