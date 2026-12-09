@@ -1,4 +1,4 @@
-# Tailscale Health Monitor (THM)
+# Tailscale Health Monitor 
 
 
 Consent-based, **read-only** system health reporting between two Windows PCs over **Tailscale** using **verified HTTPS**.
