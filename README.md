@@ -5,6 +5,18 @@ Consent-based, **read-only** system health reporting between two Windows PCs ove
 
 This repository is **independent** of `Discord-RAT-Tool`. Do not copy runtime code, configs, secrets, or ports from that project.
 
+## Project Overview
+
+Tailscale Health Monitor helps monitor
+system health across connected devices.
+
+## Features
+
+- Health monitoring
+- System status reporting
+- Secure connectivity
+- Easy configuration
+
 ## v1 scope
 
 | In scope | Out of scope |
