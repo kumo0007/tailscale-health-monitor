@@ -5,6 +5,18 @@ Consent-based, **read-only** system health reporting between two Windows PCs ove
 
 This repository is **independent** of `Discord-RAT-Tool`. Do not copy runtime code, configs, secrets, or ports from that project.
 
+## Installation Guide
+
+1. Clone this repository.
+2. Open the project folder.
+3. Follow the setup instructions.
+4. Configure your environment.
+5. Run the application.
+
+## Contribution
+
+Contributions and suggestions are welcome!
+
 ## Project Overview
 
 Tailscale Health Monitor helps monitor
